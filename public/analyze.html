@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokasyon Analizi - MacFit KDS</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MacFit KDS - Lokasyon Analizi</h1>
+            <p class="subtitle">Aday Şube Analizi Yap</p>
+        </header>
+        
+        <main>
+            <div class="form-container">
+                <form id="analyzeForm">
+                    <div class="form-group">
+                        <label for="gymId">Gym ID:</label>
+                        <input 
+                            type="number" 
+                            id="gymId" 
+                            name="gymId" 
+                            required 
+                            min="1"
+                            placeholder="Örn: 1"
+                        >
+                        <small>Analiz yapmak istediğiniz aday şube ID'sini girin</small>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="analyzeBtn">
+                        Lokasyon Analizi Yap
+                    </button>
+                </form>
+            </div>
+            
+            <div id="loading" class="loading" style="display: none;">
+                <p>Analiz yapılıyor...</p>
+            </div>
+            
+            <div id="error" class="error" style="display: none;"></div>
+            
+            <div id="result" class="result" style="display: none;">
+                <h2>Analiz Sonucu</h2>
+                <pre id="resultJson"></pre>
+            </div>
+            
+            <div class="back-link">
+                <a href="/index.html" class="btn btn-secondary">Ana Sayfaya Dön</a>
+            </div>
+        </main>
+        
+        <footer>
+            <p>MacFit KDS API &copy; 2024</p>
+        </footer>
+    </div>
+    
+    <script src="/app.js"></script>
+</body>
+</html>
+
+

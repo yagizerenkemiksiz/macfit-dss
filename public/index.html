@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacFit KDS - Decision Support API</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MacFit KDS</h1>
+            <p class="subtitle">Decision Support API</p>
+        </header>
+        
+        <main>
+            <div class="intro">
+                <p>Bu basit arayüz, MacFit Yeni Şube Lokasyon Karar Destek Sistemi (KDS) API'sini test etmek için oluşturulmuştur.</p>
+                <p class="note">Bu sadece bir demo arayüzdür. Sistemin ana bileşeni REST API'dir.</p>
+            </div>
+            
+            <div class="actions">
+                <a href="/analyze.html" class="btn btn-primary">Lokasyon Analizi Yap</a>
+            </div>
+            
+            <div class="info">
+                <h2>API Endpoints</h2>
+                <ul>
+                    <li><code>GET /api/gyms</code> - Tüm aday şubeleri listele</li>
+                    <li><code>GET /api/gyms/:id</code> - Şube detayı getir</li>
+                    <li><code>POST /api/gyms</code> - Yeni aday şube oluştur</li>
+                    <li><code>PUT /api/gyms/:id</code> - Şube bilgilerini güncelle</li>
+                    <li><code>DELETE /api/gyms/:id</code> - Şube sil</li>
+                    <li><code>GET /api/gyms/:id/analyze</code> - KDS analizi yap</li>
+                </ul>
+            </div>
+        </main>
+        
+        <footer>
+            <p>MacFit KDS API &copy; 2024</p>
+        </footer>
+    </div>
+</body>
+</html>
+
+
