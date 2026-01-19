@@ -302,16 +302,6 @@ macfit-sunucu/
 - **dotenv** - Environment variables
 - **cors** - Cross-Origin Resource Sharing
 
-## Submission Note
-
-**ÖNEMLİ:** Projeyi ZIP olarak gönderirken şu dosya/klasörleri **DİKKATE ALMAYIN / DAHİL ETMEYİN:**
-- `node_modules/` - Bağımlılıklar ZIP'e dahil edilmemelidir
-- `.git/` - Git versiyon kontrol klasörü
-- `.env` - Hassas bilgiler içerdiği için dahil edilmemelidir
-
-Sadece kaynak kod dosyaları, `.env.example`, `README.md`, `.gitignore`, ve `docs/` klasörü ZIP'e dahil edilmelidir.
-
-## Lisans
 
 ISC
 >>>>>>> 4e0ef21 (Initial commit: MacFit KDS API)
